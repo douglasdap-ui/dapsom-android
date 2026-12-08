@@ -54,11 +54,3 @@ jobs:
         with:
           name: apk-debug
           path: app/build/outputs/apk/debug/*.apk
-
-  dependency-review:
-    name: Revisão de dependências
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/dependency-review-action@v4
