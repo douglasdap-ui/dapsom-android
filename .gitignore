@@ -1,0 +1,22 @@
+# Gradle e builds
+.gradle/
+build/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Arquivos locais e segredos (nunca versionar)
+local.properties
+secrets.properties
+*.jks
+*.keystore
+google-services.json
+
+# Sistema
+.DS_Store
+Thumbs.db
