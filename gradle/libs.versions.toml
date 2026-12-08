@@ -1,0 +1,49 @@
+# Catálogo único de versões do DAPSom.
+# Regra: somente versões estáveis. Nenhum módulo declara número de versão.
+[versions]
+androidGradlePlugin = "9.5.3"
+kotlin = "2.4.21"
+ksp = "2.3.15"
+hilt = "2.61"
+spotless = "8.12.0"
+ktlint = "1.8.0"
+
+androidxActivity = "1.13.0"
+androidxComposeBom = "2026.12.00"
+androidxCore = "1.19.1"
+androidxLifecycle = "2.11.1"
+
+[libraries]
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidxActivity" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "androidxComposeBom" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "androidxCore" }
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "androidxLifecycle" }
+hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
+hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt" }
+
+# Dependências usadas apenas pelos convention plugins (build-logic)
+android-gradlePlugin = { group = "com.android.tools.build", name = "gradle", version.ref = "androidGradlePlugin" }
+kotlin-gradlePlugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
+compose-gradlePlugin = { group = "org.jetbrains.kotlin", name = "compose-compiler-gradle-plugin", version.ref = "kotlin" }
+ksp-gradlePlugin = { group = "com.google.devtools.ksp", name = "com.google.devtools.ksp.gradle.plugin", version.ref = "ksp" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }
+android-library = { id = "com.android.library", version.ref = "androidGradlePlugin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
+
+# Convention plugins do projeto (definidos em build-logic)
+dapsom-android-application = { id = "dapsom.android.application" }
+dapsom-android-application-compose = { id = "dapsom.android.application.compose" }
+dapsom-android-library = { id = "dapsom.android.library" }
+dapsom-android-library-compose = { id = "dapsom.android.library.compose" }
+dapsom-hilt = { id = "dapsom.hilt" }
+dapsom-jvm-library = { id = "dapsom.jvm.library" }
